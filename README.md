@@ -14,6 +14,7 @@ My LeetCode solutions with AI-generated explanations of my own implementations.
 | 191 | [Number of 1 Bits](0191-number-of-1-bits/) | Easy | Python | O(log n) | O(log n) |
 | 217 | [Contains Duplicate](0217-contains-duplicate/) | Easy | Python | O(n) | O(n) |
 | 258 | [Add Digits](0258-add-digits/) | Easy | Python | O(log10(n) * log10(n)) in the worst case, or practically O(log n) since the number of digits decreases logarithmically with each outer loop iteration. | O(1) |
+| 268 | [Missing Number](0268-missing-number/) | Easy | Python | O(n^2) | O(1) |
 | 326 | [Power of Three](0326-power-of-three/) | Easy | Python | O(log3(n)) | O(1) |
 | 342 | [Power of Four](0342-power-of-four/) | Easy | Python | O(log4(n)) | O(1) |
 | 496 | [Next Greater Element I](0496-next-greater-element-i/) | Easy | C++ | O(M * N) where M is the size of nums1 and N is the size of nums2, due to the nested loops searching through nums2 for each element in nums1. | O(1) auxiliary space, excluding the space required for the output vector b. |
