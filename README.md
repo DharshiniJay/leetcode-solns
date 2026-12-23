@@ -21,4 +21,5 @@ My LeetCode solutions with AI-generated explanations of my own implementations.
 | 551 | [Student Attendance Record I](0551-student-attendance-record-i/) | Easy | Python | O(N) | O(1) |
 | 704 | [Binary Search](0704-binary-search/) | Easy | Python | O(log n) | O(1) |
 | 1299 | [Replace Elements with Greatest Element on Right Side](1299-replace-elements-with-greatest-element-on-right-side/) | Easy | Python | O(N) | O(1) |
+| 1844 | [Replace All Digits with Characters](1844-replace-all-digits-with-characters/) | Easy | Python | O(N) | O(N) |
 | 2428 | [Maximum Sum of an Hourglass](2428-maximum-sum-of-an-hourglass/) | Medium | Java | O(R * C) where R is the number of rows and C is the number of columns in the grid. | O(1) because only a few primitive variables are used for tracking sums and indices, requiring constant extra space. |
