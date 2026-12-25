@@ -18,6 +18,7 @@ My LeetCode solutions with AI-generated explanations of my own implementations.
 | 268 | [Missing Number](0268-missing-number/) | Easy | Python | O(n^2) | O(1) |
 | 326 | [Power of Three](0326-power-of-three/) | Easy | Python | O(log3(n)) | O(1) |
 | 342 | [Power of Four](0342-power-of-four/) | Easy | Python | O(log4(n)) | O(1) |
+| 485 | [Max Consecutive Ones](0485-max-consecutive-ones/) | Easy | Python | O(N) | O(1) |
 | 496 | [Next Greater Element I](0496-next-greater-element-i/) | Easy | C++ | O(M * N) where M is the size of nums1 and N is the size of nums2, due to the nested loops searching through nums2 for each element in nums1. | O(1) auxiliary space, excluding the space required for the output vector b. |
 | 551 | [Student Attendance Record I](0551-student-attendance-record-i/) | Easy | Python | O(N) | O(1) |
 | 704 | [Binary Search](0704-binary-search/) | Easy | Python | O(log n) | O(1) |
