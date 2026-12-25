@@ -21,6 +21,7 @@ My LeetCode solutions with AI-generated explanations of my own implementations.
 | 496 | [Next Greater Element I](0496-next-greater-element-i/) | Easy | C++ | O(M * N) where M is the size of nums1 and N is the size of nums2, due to the nested loops searching through nums2 for each element in nums1. | O(1) auxiliary space, excluding the space required for the output vector b. |
 | 551 | [Student Attendance Record I](0551-student-attendance-record-i/) | Easy | Python | O(N) | O(1) |
 | 704 | [Binary Search](0704-binary-search/) | Easy | Python | O(log n) | O(1) |
+| 1004 | [Max Consecutive Ones III](1004-max-consecutive-ones-iii/) | Medium | Python | O(N) | O(1) |
 | 1299 | [Replace Elements with Greatest Element on Right Side](1299-replace-elements-with-greatest-element-on-right-side/) | Easy | Python | O(N) | O(1) |
 | 1844 | [Replace All Digits with Characters](1844-replace-all-digits-with-characters/) | Easy | Python | O(N) | O(N) |
 | 2256 | [Minimum Average Difference](2256-minimum-average-difference/) | Medium | Python | O(N) | O(1) |
