@@ -7,6 +7,7 @@ My LeetCode solutions with AI-generated explanations of my own implementations.
 | # | Problem | Difficulty | Language | Time | Space |
 |---|---|---|---|---|---|
 | 1 | [Two Sum](0001-two-sum/) | Easy | C++ | O(n^2) | O(1) |
+| 3 | [Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters/) | Medium | Python | O(N) | O(1) |
 | 7 | [Reverse Integer](0007-reverse-integer/) | Medium | Python | O(log10(x)) | O(1) |
 | 9 | [Palindrome Number](0009-palindrome-number/) | Easy | Python | O(N) where N is the number of digits in the integer, because converting the integer to a string and reversing it both take time proportional to the length of the string. | O(N) where N is the number of digits in the integer, because storing both the original string and the reversed string requires memory proportional to the number of digits. |
 | 26 | [Remove Duplicates from Sorted Array](0026-remove-duplicates-from-sorted-array/) | Easy | Python | O(n) | O(1) |
