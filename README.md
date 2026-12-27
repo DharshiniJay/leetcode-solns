@@ -28,3 +28,4 @@ My LeetCode solutions with AI-generated explanations of my own implementations.
 | 1844 | [Replace All Digits with Characters](1844-replace-all-digits-with-characters/) | Easy | Python | O(N) | O(N) |
 | 2256 | [Minimum Average Difference](2256-minimum-average-difference/) | Medium | Python | O(N) | O(1) |
 | 2428 | [Maximum Sum of an Hourglass](2428-maximum-sum-of-an-hourglass/) | Medium | Java | O(R * C) where R is the number of rows and C is the number of columns in the grid. | O(1) because only a few primitive variables are used for tracking sums and indices, requiring constant extra space. |
+| 3894 | [Traffic Signal Color](3894-traffic-signal-color/) | Easy | Python | O(1) | O(1) |
