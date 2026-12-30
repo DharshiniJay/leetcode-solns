@@ -7,13 +7,13 @@ class Solution(object):
                     return arr[i]
         else:
             z=[]
+            
             for i in arr:
                 c=0
                 for j in arr:
                     if i==j:
                         c+=1
                 z.append(c)
-            #y=list(s)
             p=0
             for i in range(len(z)):
                 if z[i]==1 :

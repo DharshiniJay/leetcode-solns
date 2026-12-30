@@ -8,19 +8,17 @@
 
 **Frequency Counting and Filtering**
 
-The student implemented a two-part approach. First, it checks if all elements in the array are unique by comparing the length of the list to the length of a set created from it. If they are all unique, it returns the k-th element directly. If there are duplicates, it uses nested loops to count the frequency of every element in the array, stores those counts in a new list, and then iterates through the counts to find the k-th element that has a frequency of exactly one.
+The student implemented a two-pronged approach. First, they check if all elements in the array are unique by comparing the length of a set to the length of the array. If all are unique, the k-th element is returned immediately. If there are duplicates, they count the frequency of each element using nested loops. Then, they iterate through the frequency list to find the k-th element that appears exactly once.
 
 ## Step-by-step
 
-1. Convert the input list 'arr' into a set 's' to remove duplicates and check its length.
-2. If the length of the set equals the length of the list, all elements are distinct. Return the element at index k-1.
-3. If there are duplicates, create an empty list 'z' to store frequencies.
-4. Loop through each element 'i' in 'arr' and use a nested loop to count how many times 'i' appears in 'arr'.
-5. Append the counted frequency to the list 'z'.
-6. Initialize a counter 'p' to zero and iterate through the frequency list 'z'.
-7. If a frequency is 1, increment 'p'.
-8. When 'p' equals 'k', return the corresponding element from 'arr'.
-9. If no such element is found after checking all elements, return an empty string.
+1. Convert the array into a set to check if all elements are unique.
+2. If the set length equals the array length, iterate through the array and return the element at index k-1 if k is within bounds.
+3. If duplicates exist, initialize an empty list to store the frequencies of each element.
+4. Use nested loops to count how many times each element appears in the array and append the count to the frequency list.
+5. Initialize a counter to track the number of distinct elements found so far.
+6. Iterate through the frequency list, incrementing the counter when a frequency of 1 is encountered.
+7. Return the element from the original array when the distinct counter matches k, or an empty string if no such element exists.
 
 ## Time Complexity
 
@@ -32,4 +30,4 @@ The student implemented a two-part approach. First, it checks if all elements in
 
 ## Key Concept
 
-Frequency Counting
+Hash Set and Nested Iteration
