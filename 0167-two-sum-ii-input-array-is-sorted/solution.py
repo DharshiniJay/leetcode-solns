@@ -11,4 +11,4 @@ class Solution(object):
                 l+=1
             else:
                 r=r-1        
-        return z
+        

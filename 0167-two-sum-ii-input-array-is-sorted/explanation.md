@@ -6,23 +6,22 @@
 
 ## Algorithm
 
-**Two Pointer Approach**
+**Two-Pointer Approach**
 
-The student implemented the two-pointer technique. Since the input array is already sorted, they placed one pointer at the beginning and another at the end of the array. They calculated the sum of the elements at both pointers. If the sum matches the target, they returned the 1-indexed positions. If the sum is less than the target, they moved the left pointer to the right to increase the sum. If the sum is greater than the target, they moved the right pointer to the left to decrease the sum.
+The student implemented the two-pointer technique to find two numbers in a sorted array that add up to a specific target. By placing one pointer at the beginning and the other at the end of the array, the algorithm checks their sum. If the sum matches the target, it returns the 1-based indices. If the sum is too small, the left pointer moves right to increase the sum. If the sum is too large, the right pointer moves left to decrease the sum.
 
 ## Step-by-step
 
-1. Initialize left pointer l at index 0 and right pointer r at the last index of the numbers array.
-2. Start a while loop that continues as long as l is less than r.
-3. Calculate the sum s of the elements at numbers[l] and numbers[r].
-4. Check if s equals the target. If it does, return the 1-based indices [l+1, r+1].
-5. If s is less than the target, increment the left pointer l by 1 to get a larger sum.
-6. If s is greater than the target, decrement the right pointer r by 1 to get a smaller sum.
-7. Repeat the process until the pointers meet or the target is found.
+1. Initialize two pointers, l at the beginning (index 0) and r at the end (index len(numbers) - 1) of the array.
+2. Enter a while loop that continues as long as the left pointer is less than the right pointer.
+3. Calculate the sum s of the elements at the left and right pointers.
+4. Check if the sum s is equal to the target. If it is, return the 1-based indices [l + 1, r + 1].
+5. If the sum s is less than the target, increment the left pointer l by 1 to get a larger sum.
+6. If the sum s is greater than the target, decrement the right pointer r by 1 to get a smaller sum.
 
 ## Time Complexity
 
-**O(N)**
+**O(n)**
 
 ## Space Complexity
 
